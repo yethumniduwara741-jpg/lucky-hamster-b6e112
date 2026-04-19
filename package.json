@@ -1,0 +1,11 @@
+{
+  "name": "facelessai-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FacelessAI landing site with AI script generation via Netlify AI Gateway.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "@netlify/functions": "^3.0.0"
+  }
+}
